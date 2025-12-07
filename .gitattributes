@@ -1,0 +1,2 @@
+data/raw/UK_Accident.csv filter=lfs diff=lfs merge=lfs -text
+data/processed/accident_processed.csv filter=lfs diff=lfs merge=lfs -text
